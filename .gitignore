@@ -1,0 +1,17 @@
+# Netlify CLI / build
+.netlify/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Никогда не коммитим переменные окружения,
+# даже если случайно создадим .env локально
+.env
+.env.*
